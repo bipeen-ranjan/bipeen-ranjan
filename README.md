@@ -28,7 +28,7 @@ I build Generative AI apps, RAG pipelines, and data quality tools with an emphas
 **Clarity · Practicality · Reliability · Impact**
 
 <p align="center">
-  <img src="./assets/banner-bottom.jpg" width="55%" alt="Bottom Banner" />
+  <img src="./assets/banner-bottom.jpg" width="45%" alt="Bottom Banner" />
 </p>
 
 <p align="center">
