@@ -5,7 +5,7 @@
 <h1 align="center">Bipeen Raj</h1>
 
 <p align="center">
-  <b>Applied AI Engineer · Generative AI · Python</b>
+  <b> AI Engineer · Generative AI · Python</b>
 </p>
 
 <p align="center">
@@ -28,7 +28,7 @@ I build Generative AI apps, RAG pipelines, and data quality tools with an emphas
 **Clarity · Practicality · Reliability · Impact**
 
 <p align="center">
-  <img src="./assets/banner-bottom.jpg" width="100%" alt="Bottom Banner" />
+  <img src="./assets/banner-bottom.jpg" width="55%" alt="Bottom Banner" />
 </p>
 
 <p align="center">
